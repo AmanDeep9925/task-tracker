@@ -5,17 +5,21 @@ import java.time.LocalDateTime;
 public class Task {
     private int id;
     private String description;
-    private int status;
+    private String status;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
+    public Task() {}
 
     public Task(int id, String description) {
         this.id = id;
         this.description = description;
+        this.status = "TO-DO";
+        this.createdAt = LocalDateTime.now();
+        this.updatedAt = LocalDateTime.now();
     }
 
-    public Task(int id, String description, int status) {
+    public Task(int id, String description, String status) {
         this.id = id;
         this.description = description;
         this.status = status;
@@ -37,11 +41,11 @@ public class Task {
         this.description = description;
     }
 
-    public int getStatus() {
+    public String getStatus() {
         return status;
     }
 
-    public void setStatus(int status) {
+    public void setStatus(String status) {
         this.status = status;
     }
 

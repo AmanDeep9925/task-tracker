@@ -4,5 +4,7 @@ public enum Commands {
     ADD,
     UPDATE,
     DELETE,
-    LIST;
+    LIST,
+    MARK_IN_PROGRESS,
+    MARK_DONE;
 }
